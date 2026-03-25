@@ -17,17 +17,17 @@ def coletar_idades():
         entrada = input(f"  Idade {len(idades)+1}: ").strip()
         if entrada == "":
             if len(idades) == 0:
-                print("  ⚠  Informe ao menos uma idade!")
+                print("Informe ao menos uma idade!")
                 continue
             break
         try:
             idade = int(entrada)
             if idade < 0 or idade > 150:
-                print("  ⚠  Idade inválida. Digite um valor entre 0 e 150.")
+                print("Idade inválida. Digite um valor entre 0 e 150.")
                 continue
             idades.append(idade)
         except ValueError:
-            print("  ⚠  Digite apenas números inteiros.")
+            print("Digite apenas números inteiros.")
 
     return idades
 
