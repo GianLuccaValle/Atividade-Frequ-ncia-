@@ -37,7 +37,6 @@ def exibir_rol(idades):
     print("  ROL (idades em ordem crescente)")
     separador()
     linha = "  " + ", ".join(str(i) for i in rol)
-    # Quebra de linha se muito longo
     if len(linha) > 53:
         partes = []
         linha_atual = "  "
